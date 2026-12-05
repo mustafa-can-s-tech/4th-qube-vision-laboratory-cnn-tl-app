@@ -70,11 +70,14 @@ Every dataset was evaluated using both a custom deep CNN architecture (featuring
 ├── fruit_veg_tl/                # Standalone Streamlit app for Fruits & Veg Xception
 ├── rice_cnn/                    # Standalone Streamlit app for Rice Custom CNN
 ├── rice_tl/                     # Standalone Streamlit app for Rice VGG16
+├── .gitignore                   # Excludes large .keras model binaries and cache files
 ├── CNN_TL.ipynb                 # End-to-end EDA, training, evaluation & comparison notebook
+├── LICENSE                      # CC BY-NC-ND 4.0 License
+├── README.md                    # Project documentation
+├── Teknik Rapor.docx            # Comprehensive Turkish technical report
 ├── main_app.py                  # Unified multi-domain Streamlit laboratory application
 ├── requirements.txt             # Python dependencies
-├── LICENSE                      # CC BY-NC-ND 4.0 License
-└── README.md                    # Project documentation
+└── update_apps.py               # Automation script for generating standalone Streamlit apps
 ```
 
 ---
